@@ -1,0 +1,1413 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="المخبز الملكي الحديث - أجود أنواع الخبز والمعجنات والحلويات في أكتوبر الحي الثالث">
+<title>المخبز الملكي الحديث | Royal Bakery</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --red: #c91527;
+  --dark-red: #920b1b;
+  --gray: #777;
+  --light-gray: #f4f4f4;
+  --black: #171717;
+  --white: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: #fff;
+  color: var(--black);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* TOP BAR */
+
+.topbar {
+  background: var(--black);
+  color: white;
+  padding: 9px 6%;
+  text-align: center;
+  font-size: 13px;
+}
+
+.topbar span {
+  color: #ff5363;
+  font-weight: 800;
+}
+
+/* HEADER */
+
+header {
+  background: white;
+  box-shadow: 0 3px 20px rgba(0,0,0,.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  max-width: 1250px;
+  margin: auto;
+  min-height: 85px;
+  padding: 10px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.logo-text h2 {
+  font-size: 19px;
+  color: var(--red);
+  font-weight: 900;
+}
+
+.logo-text p {
+  font-size: 10px;
+  color: #777;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--red);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cart-button {
+  background: var(--red);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.menu-btn {
+  display: none;
+  border: none;
+  background: var(--red);
+  color: white;
+  padding: 9px 13px;
+  border-radius: 7px;
+  font-size: 20px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  background:
+  linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.38)),
+  url('images/oven.webp') center/cover no-repeat;
+  color: white;
+}
+
+.hero-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 70px 15px;
+}
+
+.hero-label {
+  display: inline-block;
+  background: var(--red);
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 6vw, 65px);
+  font-weight: 900;
+  line-height: 1.5;
+  max-width: 700px;
+}
+
+.hero h1 span {
+  color: #ff394e;
+}
+
+.hero p {
+  color: #eee;
+  font-size: 16px;
+  margin-top: 15px;
+  max-width: 550px;
+  line-height: 2;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.main-btn {
+  background: var(--red);
+  color: white;
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-weight: 800;
+  border: 2px solid var(--red);
+  transition: .3s;
+}
+
+.main-btn:hover {
+  background: var(--dark-red);
+  transform: translateY(-3px);
+}
+
+.second-btn {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.second-btn:hover {
+  background: white;
+  color: black;
+}
+
+/* FEATURES */
+
+.features {
+  max-width: 1150px;
+  margin: -35px auto 50px;
+  position: relative;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+  padding: 0 20px;
+}
+
+.feature {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0,0,0,.09);
+  border-bottom: 3px solid var(--red);
+}
+
+.feature .icon {
+  font-size: 30px;
+}
+
+.feature h3 {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.feature p {
+  color: #888;
+  font-size: 12px;
+}
+
+/* SECTION TITLES */
+
+.section {
+  max-width: 1250px;
+  margin: 80px auto;
+  padding: 0 25px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading small {
+  color: var(--red);
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  font-size: 35px;
+  font-weight: 900;
+  margin: 8px 0;
+}
+
+.section-heading p {
+  color: #888;
+  font-size: 14px;
+}
+
+.section-heading h2 span {
+  color: var(--red);
+}
+
+/* SEARCH AND FILTER */
+
+.product-tools {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px 17px;
+  width: 280px;
+  font-family: inherit;
+  outline: none;
+}
+
+.search-box:focus {
+  border-color: var(--red);
+}
+
+.filter-btn {
+  background: #eee;
+  color: #333;
+  border: none;
+  padding: 10px 17px;
+  border-radius: 7px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--red);
+  color: white;
+}
+
+/* PRODUCTS */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 22px;
+}
+
+.product-card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: .35s;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.11);
+}
+
+.product-image {
+  height: 205px;
+  overflow: hidden;
+  background: #eee;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.08);
+}
+
+.product-info {
+  padding: 17px;
+  text-align: center;
+}
+
+.product-info h3 {
+  font-size: 17px;
+  font-weight: 900;
+  margin-bottom: 7px;
+}
+
+.product-info p {
+  font-size: 12px;
+  color: #888;
+  line-height: 1.8;
+  min-height: 43px;
+}
+
+.product-bottom {
+  margin-top: 15px;
+}
+
+.add-cart {
+  background: var(--red);
+  border: none;
+  color: white;
+  width: 100%;
+  padding: 10px;
+  border-radius: 7px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.add-cart:hover {
+  background: var(--dark-red);
+}
+
+/* ABOUT */
+
+.about {
+  background: #f5f5f5;
+  padding: 75px 20px;
+}
+
+.about-inner {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-image img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.15);
+}
+
+.about-text small {
+  color: var(--red);
+  font-weight: 900;
+}
+
+.about-text h2 {
+  font-size: 35px;
+  font-weight: 900;
+  margin: 15px 0;
+}
+
+.about-text h2 span {
+  color: var(--red);
+}
+
+.about-text p {
+  color: #666;
+  line-height: 2.2;
+  font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact {
+  background: var(--black);
+  color: white;
+  padding: 70px 20px;
+}
+
+.contact-inner {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+  text-align: center;
+}
+
+.contact-card {
+  background: #252525;
+  border-radius: 12px;
+  padding: 30px 15px;
+  border-top: 3px solid var(--red);
+}
+
+.contact-card .icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.contact-card h3 {
+  margin-bottom: 10px;
+  color: #ff4a5c;
+}
+
+.contact-card p {
+  color: #ddd;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* FOOTER */
+
+footer {
+  background: #101010;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+footer .footer-logo {
+  color: var(--red);
+  font-size: 25px;
+  font-weight: 900;
+}
+
+footer p {
+  color: #999;
+  font-size: 12px;
+  margin-top: 10px;
+  line-height: 2;
+}
+
+footer .designer {
+  color: white;
+  font-weight: 800;
+  margin-top: 20px;
+}
+
+footer .designer span {
+  color: #ff4356;
+}
+
+/* CART MODAL */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.7);
+  z-index: 2000;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+.modal.show {
+  display: flex;
+}
+
+.modal-content {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  border-radius: 13px;
+  padding: 25px;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.close-modal {
+  border: none;
+  background: #eee;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 18px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+}
+
+.remove-item {
+  color: var(--red);
+  border: none;
+  background: none;
+  font-weight: bold;
+}
+
+.cart-empty {
+  color: #888;
+  text-align: center;
+  padding: 20px;
+}
+
+.cart-count {
+  background: white;
+  color: var(--red);
+  border-radius: 50%;
+  padding: 1px 6px;
+  margin-right: 5px;
+}
+
+/* FLOATING BUTTON */
+
+.float-button {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: var(--red);
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.2);
+  z-index: 900;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px) {
+  .products-grid {
+    grid-template-columns: repeat(3,1fr);
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+}
+
+@media(max-width:700px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    background: white;
+    padding: 15px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 8px;
+  }
+
+  .hero {
+    min-height: 520px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+    margin-top: 20px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+  }
+
+  .product-image {
+    height: 145px;
+  }
+
+  .product-info {
+    padding: 12px 8px;
+  }
+
+  .product-info h3 {
+    font-size: 14px;
+  }
+
+  .about-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image img {
+    height: 270px;
+  }
+
+  .contact-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+}
+
+@media(max-width:380px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  أهلاً بكم في <span>المخبز الملكي الحديث</span> - الجودة والطعم الأصيل
+</div>
+
+<header>
+  <nav class="navbar">
+
+    <a href="#home" class="logo">
+      <img src="images/logo.webp" alt="شعار المخبز الملكي">
+      <div class="logo-text">
+        <h2>المخبز الملكي</h2>
+        <p>MODERN ROYAL BAKERY</p>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">الرئيسية</a></li>
+      <li><a href="#bread">المخبوزات</a></li>
+      <li><a href="#pastries">المعجنات</a></li>
+      <li><a href="#sweets">الحلويات</a></li>
+      <li><a href="#about">عن المخبز</a></li>
+      <li><a href="#contact">تواصل معنا</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="cart-button" onclick="openCart()">
+        🛒 السلة
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+
+      <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </div>
+
+  </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="hero-content">
+
+    <span class="hero-label">مرحباً بكم في عالم المخبوزات</span>
+
+    <h1>
+      المخبز الملكي الحديث
+      <br>
+      <span>طعم الأصالة.. وجودة تستحقها</span>
+    </h1>
+
+    <p>
+      نقدم لكم أشهى أنواع الخبز الطازج والمعجنات
+      والحلويات المصنوعة بعناية وحب لتستمتعوا
+      بأفضل مذاق في كل يوم.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#bread" class="main-btn">اكتشف منتجاتنا</a>
+      <a href="#contact" class="second-btn">زورونا الآن</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+
+<div class="features">
+
+  <div class="feature">
+    <div class="icon">🥖</div>
+    <h3>منتجات طازجة</h3>
+    <p>نقدم لكم منتجات مخبوزة بعناية</p>
+  </div>
+
+  <div class="feature">
+    <div class="icon">⭐</div>
+    <h3>جودة ملكية</h3>
+    <p>نهتم بأدق التفاصيل في كل منتج</p>
+  </div>
+
+  <div class="feature">
+    <div class="icon">❤️</div>
+    <h3>طعم يحبه الجميع</h3>
+    <p>نكهات متنوعة تناسب جميع الأذواق</p>
+  </div>
+
+</div>
+
+<!-- PRODUCTS -->
+
+<section class="section" id="products">
+
+  <div class="section-heading">
+    <small>OUR PRODUCTS</small>
+    <h2>اكتشف <span>منتجاتنا</span></h2>
+    <p>مجموعة متنوعة من أجود المخبوزات والمعجنات والحلويات</p>
+  </div>
+
+  <div class="product-tools">
+
+    <input
+      type="text"
+      id="searchInput"
+      class="search-box"
+      placeholder="🔍 ابحث عن منتج..."
+      oninput="filterProducts()"
+    >
+
+    <button class="filter-btn active" onclick="setFilter('all',this)">
+      الكل
+    </button>
+
+    <button class="filter-btn" onclick="setFilter('bread',this)">
+      المخبوزات
+    </button>
+
+    <button class="filter-btn" onclick="setFilter('pastry',this)">
+      المعجنات
+    </button>
+
+    <button class="filter-btn" onclick="setFilter('sweet',this)">
+      الحلويات
+    </button>
+
+  </div>
+
+  <div class="products-grid" id="productsGrid"></div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+  <div class="about-inner">
+
+    <div class="about-image">
+      <img src="images/shop-cake.webp" alt="منتجات المخبز الملكي">
+    </div>
+
+    <div class="about-text">
+
+      <small>ABOUT ROYAL BAKERY</small>
+
+      <h2>
+        حكاية طعم
+        <span>ملكي أصيل</span>
+      </h2>
+
+      <p>
+        في المخبز الملكي الحديث نؤمن أن المخبوزات
+        ليست مجرد طعام، بل هي متعة يومية تجمع
+        العائلة والأصدقاء.
+
+        <br><br>
+
+        لذلك نحرص على تقديم تشكيلة مميزة من
+        الخبز والمعجنات والحلويات، مع الاهتمام
+        بالجودة والمذاق والتنوع.
+
+        <br><br>
+
+        المخبز الملكي الحديث.. اختياركم الملكي
+        لكل يوم.
+      </p>
+
+      <br>
+
+      <a href="#contact" class="main-btn">تعرف علينا أكثر</a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <div class="section-heading">
+    <small style="color:#ff5363">CONTACT US</small>
+    <h2 style="color:white">
+      يسعدنا <span>زيارتكم</span>
+    </h2>
+    <p style="color:#bbb">نحن في انتظاركم لتجربة مذاق مميز</p>
+  </div>
+
+  <div class="contact-inner">
+
+    <div class="contact-card">
+      <div class="icon">📍</div>
+      <h3>عنوان المخبز</h3>
+      <p>
+        مدينة 6 أكتوبر<br>
+        الحي الثالث<br>
+        خلف البنك الأهلي
+      </p>
+    </div>
+
+    <div class="contact-card">
+      <div class="icon">✉️</div>
+      <h3>البريد الإلكتروني</h3>
+      <p>
+        <a href="mailto:jackzzmah@gmail.com">
+          jackzzmah@gmail.com
+        </a>
+      </p>
+    </div>
+
+    <div class="contact-card">
+      <div class="icon">🕒</div>
+      <h3>زيارتكم تسعدنا</h3>
+      <p>
+        زورونا في مقر المخبز<br>
+        واستمتعوا بمنتجاتنا المتنوعة
+      </p>
+    </div>
+
+  </div>
+
+  <div style="text-align:center;margin-top:30px">
+    <a
+      href="https://www.google.com/maps/search/?api=1&query=المخبز+الملكي+الحديث+الحي+الثالث+6+اكتوبر"
+      target="_blank"
+      class="main-btn"
+    >
+      📍 موقعنا على الخريطة
+    </a>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="footer-logo">
+    ROYAL BAKERY 👑
+  </div>
+
+  <p>
+    المخبز الملكي الحديث
+    <br>
+    الجودة.. الطعم.. الثقة
+    <br>
+    مدينة 6 أكتوبر - الحي الثالث
+  </p>
+
+  <p>
+    Email:
+    <a href="mailto:jackzzmah@gmail.com">
+      jackzzmah@gmail.com
+    </a>
+  </p>
+
+  <p class="designer">
+    Designed & Developed By
+    <span>eng.jacksa</span>
+  </p>
+
+  <p>
+    جميع الحقوق محفوظة © 2026
+    Royal Bakery
+  </p>
+
+</footer>
+
+<!-- CART -->
+
+<div class="modal" id="cartModal">
+
+  <div class="modal-content">
+
+    <div class="modal-header">
+      <h2>🛒 سلة المنتجات</h2>
+      <button class="close-modal" onclick="closeCart()">✕</button>
+    </div>
+
+    <div id="cartItems">
+      <p class="cart-empty">السلة فارغة حالياً</p>
+    </div>
+
+    <button
+      class="main-btn"
+      style="width:100%;margin-top:20px"
+      onclick="sendOrder()"
+    >
+      إرسال الطلب عبر البريد
+    </button>
+
+  </div>
+
+</div>
+
+<a href="#home" class="float-button" title="العودة للأعلى">↑</a>
+
+<script>
+
+/* PRODUCTS DATA */
+
+const products = [
+
+  // BREAD
+
+  {
+    name:"الخبز الشامي",
+    category:"bread",
+    description:"خبز شامي طازج مناسب لجميع الوجبات",
+    image:"https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"
+  },
+
+  {
+    name:"الخبز الفرنسي",
+    category:"bread",
+    description:"خبز فرنسي بقوام مميز ومذاق رائع",
+    image:"https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=600"
+  },
+
+  {
+    name:"خبز الكايزر",
+    category:"bread",
+    description:"كايزر طازج للسندوتشات والوجبات",
+    image:"https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=600"
+  },
+
+  {
+    name:"الخبز السوري",
+    category:"bread",
+    description:"خبز سوري خفيف ولذيذ",
+    image:"https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=600"
+  },
+
+  {
+    name:"خبز الردة",
+    category:"bread",
+    description:"خبز غني بالردة ومناسب لمحبي المذاق البلدي",
+    image:"https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600"
+  },
+
+  {
+    name:"خبز الحبة الكاملة",
+    category:"bread",
+    description:"خبز الحبوب الكاملة لمحبي الخيارات المتنوعة",
+    image:"https://images.unsplash.com/photo-1534620808146-d33bb39128b2?w=600"
+  },
+
+  {
+    name:"خبز السمسم",
+    category:"bread",
+    description:"خبز مميز مغطى بحبات السمسم",
+    image:"images/sesame-bread.webp"
+  },
+
+  {
+    name:"خبز المخبز الملكي",
+    category:"bread",
+    description:"من منتجاتنا المميزة",
+    image:"images/oven.webp"
+  },
+
+  // PASTRIES
+
+  {
+    name:"كرواسون",
+    category:"pastry",
+    description:"كرواسون هش بطبقات ذهبية",
+    image:"https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600"
+  },
+
+  {
+    name:"كرواسون بالجبنة",
+    category:"pastry",
+    description:"كرواسون محشو بالجبنة",
+    image:"https://images.unsplash.com/photo-1530610476181-d83430b64dcd?w=600"
+  },
+
+  {
+    name:"البقسماط",
+    category:"pastry",
+    description:"بقسماط مقرمش مناسب مع الشاي",
+    image:"https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600"
+  },
+
+  {
+    name:"الإنجليش كيك",
+    category:"pastry",
+    description:"كيك طري وشهي بطعم مميز",
+    image:"https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600"
+  },
+
+  {
+    name:"ميني بيتزا",
+    category:"pastry",
+    description:"قطع بيتزا صغيرة بطعم رائع",
+    image:"https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+  },
+
+  {
+    name:"البيتي فور",
+    category:"pastry",
+    description:"قطع بيتي فور متنوعة ومميزة",
+    image:"https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600"
+  },
+
+  {
+    name:"البسكويت",
+    category:"pastry",
+    description:"بسكويت شهي ومقرمش",
+    image:"https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600"
+  },
+
+  {
+    name:"الكعك",
+    category:"pastry",
+    description:"كعك بطعم شرقي أصيل",
+    image:"https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600"
+  },
+
+  // SWEETS
+
+  {
+    name:"التورتات",
+    category:"sweet",
+    description:"تورتات للمناسبات والاحتفالات",
+    image:"images/shop-cake.webp"
+  },
+
+  {
+    name:"السينابون",
+    category:"sweet",
+    description:"رولات سينابون بالقرفة والصوص",
+    image:"https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=600"
+  },
+
+  {
+    name:"حلويات بالقشطة",
+    category:"sweet",
+    description:"حلويات غنية بالقشطة والكريمة",
+    image:"https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600"
+  },
+
+  {
+    name:"قطع الشوكولاتة",
+    category:"sweet",
+    description:"قطع حلوى بالشوكولاتة",
+    image:"https://images.unsplash.com/photo-1511381939415-e44015466834?w=600"
+  },
+
+  {
+    name:"الدوناتس",
+    category:"sweet",
+    description:"دوناتس بنكهات وتغطيات متنوعة",
+    image:"https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600"
+  },
+
+  {
+    name:"حلويات المخبز الملكي",
+    category:"sweet",
+    description:"تشكيلة من الحلويات المميزة",
+    image:"images/sweets.webp"
+  }
+
+];
+
+/* DISPLAY PRODUCTS */
+
+let currentFilter = "all";
+let cart = [];
+
+const grid = document.getElementById("productsGrid");
+
+function displayProducts() {
+
+  const search = document
+    .getElementById("searchInput")
+    .value
+    .trim()
+    .toLowerCase();
+
+  const filtered = products.filter(product => {
+
+    const matchesCategory =
+      currentFilter === "all" ||
+      product.category === currentFilter;
+
+    const matchesSearch =
+      product.name.toLowerCase().includes(search);
+
+    return matchesCategory && matchesSearch;
+
+  });
+
+  grid.innerHTML = "";
+
+  if (filtered.length === 0) {
+    grid.innerHTML =
+      "<p style='text-align:center;grid-column:1/-1;padding:30px'>لا توجد منتجات مطابقة للبحث</p>";
+    return;
+  }
+
+  filtered.forEach((product) => {
+
+    const card = document.createElement("div");
+    card.className = "product-card";
+
+    const image = document.createElement("img");
+    image.src = product.image;
+    image.alt = product.name;
+    image.loading = "lazy";
+    image.onerror = function() {
+      this.src = "https://placehold.co/600x400/f3f3f3/c91527?text=Royal+Bakery";
+    };
+
+    const imageContainer = document.createElement("div");
+    imageContainer.className = "product-image";
+    imageContainer.appendChild(image);
+
+    const info = document.createElement("div");
+    info.className = "product-info";
+
+    const heading = document.createElement("h3");
+    heading.textContent = product.name;
+
+    const description = document.createElement("p");
+    description.textContent = product.description;
+
+    const bottom = document.createElement("div");
+    bottom.className = "product-bottom";
+
+    const button = document.createElement("button");
+    button.className = "add-cart";
+    button.textContent = "أضف إلى السلة +";
+
+    button.addEventListener("click", () => addToCart(product));
+
+    bottom.appendChild(button);
+
+    info.appendChild(heading);
+    info.appendChild(description);
+    info.appendChild(bottom);
+
+    card.appendChild(imageContainer);
+    card.appendChild(info);
+
+    grid.appendChild(card);
+
+  });
+
+}
+
+/* FILTER */
+
+function setFilter(category, button) {
+
+  currentFilter = category;
+
+  document.querySelectorAll(".filter-btn")
+    .forEach(btn => btn.classList.remove("active"));
+
+  button.classList.add("active");
+
+  displayProducts();
+
+}
+
+function filterProducts() {
+  displayProducts();
+}
+
+/* CART */
+
+function addToCart(product) {
+
+  cart.push(product);
+
+  updateCart();
+
+  alert("تمت إضافة " + product.name + " إلى السلة");
+
+}
+
+function updateCart() {
+
+  document.getElementById("cartCount").textContent = cart.length;
+
+  const container = document.getElementById("cartItems");
+
+  if (cart.length === 0) {
+    container.innerHTML =
+      '<p class="cart-empty">السلة فارغة حالياً</p>';
+    return;
+  }
+
+  container.innerHTML = "";
+
+  cart.forEach((item,index) => {
+
+    const row = document.createElement("div");
+    row.className = "cart-item";
+
+    const name = document.createElement("span");
+    name.textContent = item.name;
+
+    const remove = document.createElement("button");
+    remove.className = "remove-item";
+    remove.textContent = "حذف";
+
+    remove.onclick = function() {
+      cart.splice(index,1);
+      updateCart();
+    };
+
+    row.appendChild(name);
+    row.appendChild(remove);
+
+    container.appendChild(row);
+
+  });
+
+}
+
+function openCart() {
+  document.getElementById("cartModal").classList.add("show");
+}
+
+function closeCart() {
+  document.getElementById("cartModal").classList.remove("show");
+}
+
+/* ORDER */
+
+function sendOrder() {
+
+  if (cart.length === 0) {
+    alert("من فضلك أضف منتجات إلى السلة أولاً");
+    return;
+  }
+
+  const order = cart.map(item => item.name).join("\n");
+
+  const subject = encodeURIComponent("طلب جديد من المخبز الملكي");
+
+  const body = encodeURIComponent(
+    "مرحباً، أريد طلب المنتجات التالية:\n\n" +
+    order +
+    "\n\nالاسم:\nرقم الهاتف:\nالعنوان:"
+  );
+
+  window.location.href =
+    "mailto:jackzzmah@gmail.com?subject=" +
+    subject +
+    "&body=" + body;
+
+}
+
+/* MOBILE MENU */
+
+function toggleMenu() {
+
+  document
+    .getElementById("navLinks")
+    .classList.toggle("open");
+
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    document
+      .getElementById("navLinks")
+      .classList.remove("open");
+
+  });
+
+});
+
+/* INITIALIZE */
+
+displayProducts();
+
+</script>
+
+</body>
+</html>
